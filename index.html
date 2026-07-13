@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yogesh Pandey — Computer Engineering Student & Developer from Nepal. Explore my projects, skills, and get in touch." />
+  <meta name="keywords" content="Yogesh Pandey, developer, Nepal, portfolio, computer engineering, software developer" />
+  <meta name="author" content="Yogesh Pandey" />
+  <meta property="og:title" content="Yogesh Pandey — Developer Portfolio" />
+  <meta property="og:description" content="Computer Engineering Student & Developer from Kathmandu, Nepal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yogeshpandey1.com.np" />
+  <title>Yogesh Pandey — Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- NAVBAR -->
+  <!-- ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">Y<span>.</span>Pandey</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#skills" data-nav="skills">Skills</a></li>
+        <li><a href="#education" data-nav="education">Education</a></li>
+        <li><a href="#projects" data-nav="projects">Projects</a></li>
+        <li><a href="#experience" data-nav="experience">Activities</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+      </ul>
+      <div class="nav-hamburger" id="nav-hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- HERO SECTION -->
+  <!-- ============================================ -->
+  <section class="hero section" id="hero">
+    <!-- Background orbs -->
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>Available for opportunities</span>
+        </div>
+
+        <h1 class="hero-name">
+          Hi, I'm<br />
+          <span class="gradient-text">Yogesh Pandey</span>
+        </h1>
+
+        <div class="hero-typing">
+          <span id="typing-text"></span>
+          <span class="cursor"></span>
+        </div>
+
+        <p class="hero-description">
+          Computer Engineering student passionate about building software that solves real-world problems. 
+          Experienced with full-stack development, mobile apps, and cloud technologies.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" id="cta-projects">
+            <i data-lucide="folder-open" style="width:18px;height:18px"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="cta-contact">
+            <i data-lucide="send" style="width:18px;height:18px"></i>
+            Get In Touch
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/yogeshpd42" target="_blank" rel="noopener" aria-label="GitHub" id="social-github">
+            <i data-lucide="github" style="width:20px;height:20px"></i>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" id="social-linkedin">
+            <i data-lucide="linkedin" style="width:20px;height:20px"></i>
+          </a>
+          <a href="mailto:niranjanpd46@gmail.com" aria-label="Email" id="social-email">
+            <i data-lucide="mail" style="width:20px;height:20px"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-ring"></div>
+          <div class="hero-image">
+             <img src="img/profile.webp" alt="Profile photo">
+          </div>
+
+          <!-- Floating badges -->
+          <div class="floating-badge floating-badge-1">
+            <span class="badge-icon">💻</span> Full-Stack Dev
+          </div>
+          <div class="floating-badge floating-badge-2">
+            <span class="badge-icon">📱</span> Flutter & Mobile
+          </div>
+          <div class="floating-badge floating-badge-3">
+            <span class="badge-icon">☁️</span> Cloud & Edge
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+        <p class="section-subtitle">A brief introduction to my journey, passions, and what drives me as a developer.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Building the future, one line at a time.</h3>
+          <p>
+            I'm <span class="about-highlight">Yogesh Pandey</span>, a Computer Engineering student at 
+            <span class="about-highlight">Sagarmatha Engineering College</span> in Lalitpur, Nepal. 
+            I'm passionate about creating software solutions that make a real difference in people's lives.
+          </p>
+          <p>
+            From building medical tracking systems to custom blockchain implementations, 
+            I love diving deep into complex problems and emerging with elegant solutions. 
+            I work across the full stack — from crafting beautiful UIs with Flutter to 
+            building robust backends with Node.js.
+          </p>
+          <p>
+            When I'm not coding, you'll find me participating in hackathons, 
+            exploring new technologies, or learning another language (I speak five!).
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card reveal reveal-delay-1">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card reveal reveal-delay-2">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Hackathons</span>
+            </div>
+            <div class="stat-card reveal reveal-delay-3">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Languages</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info reveal">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Kirtipur-09, Kathmandu, Nepal</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🎓</div>
+            <div>
+              <h4>Education</h4>
+              <p>B.E. Computer Engineering (In Progress)</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>niranjanpd46@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+977-9865901257</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌐</div>
+            <div>
+              <h4>Languages</h4>
+              <p>Nepali, English, Hindi, Doteli, Basic Spanish</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SKILLS SECTION -->
+  <!-- ============================================ -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">Technologies I Work With</h2>
+        <p class="section-subtitle">A curated set of tools and technologies I use to bring ideas to life.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">⚡</div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-tag"><span class="skill-dot"></span> C</div>
+            <div class="skill-tag"><span class="skill-dot"></span> C++</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Python</div>
+            <div class="skill-tag"><span class="skill-dot"></span> JavaScript</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Dart</div>
+          </div>
+        </div>
+
+        <!-- Web & Mobile -->
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🌐</div>
+            <h3>Web & Mobile</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-tag"><span class="skill-dot"></span> HTML5</div>
+            <div class="skill-tag"><span class="skill-dot"></span> CSS3</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Node.js</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Flutter</div>
+            <div class="skill-tag"><span class="skill-dot"></span> REST APIs</div>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-category reveal reveal-delay-3">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🛠️</div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-tag"><span class="skill-dot"></span> Git & GitHub</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Cloudflare</div>
+            <div class="skill-tag"><span class="skill-dot"></span> VS Code</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Linux</div>
+          </div>
+        </div>
+
+        <!-- CS Fundamentals -->
+        <div class="skill-category reveal reveal-delay-4">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🧠</div>
+            <h3>CS Fundamentals</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-tag"><span class="skill-dot"></span> Data Structures</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Algorithms</div>
+            <div class="skill-tag"><span class="skill-dot"></span> Problem Solving</div>
+            <div class="skill-tag"><span class="skill-dot"></span> OOP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- EDUCATION SECTION -->
+  <!-- ============================================ -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Education</span>
+        <h2 class="section-title">Academic Journey</h2>
+        <p class="section-subtitle">My educational path through engineering and beyond.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Sagarmatha Engineering -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 — Present</span>
+            <h3>Bachelor's in Computer Engineering</h3>
+            <h4>Sagarmatha Engineering College, Sanepa, Lalitpur</h4>
+            <p>Currently pursuing B.E. in Computer Engineering. Building projects in full-stack development, 
+            mobile applications, and exploring cloud & edge computing technologies.</p>
+          </div>
+        </div>
+
+        <!-- Radiant Secondary -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2020 — 2022</span>
+            <h3>Higher Secondary Education (+2)</h3>
+            <h4>Radiant Secondary School, Kanchanpur</h4>
+            <p>Completed +2 level education with a focus on science and mathematics, 
+            building a strong foundation for engineering studies.</p>
+          </div>
+        </div>
+
+        <!-- Adarsh Vidya Niketan -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">— 2020</span>
+            <h3>Secondary Education (SEE)</h3>
+            <h4>Adarsh Vidya Niketan, Kanchanpur</h4>
+            <p>Completed SEE (Secondary Education Examination) with distinction, 
+            developing early interests in technology and problem-solving.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PROJECTS SECTION -->
+  <!-- ============================================ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Things I've Built</h2>
+        <p class="section-subtitle">A selection of projects that showcase my skills and passion for development.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- MedAdhere -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-image">
+            <div class="project-image-placeholder">🏥</div>
+            <div class="project-overlay">
+              <a href="https://github.com/yogeshpd69" target="_blank" class="project-link" aria-label="GitHub">
+                <i data-lucide="github" style="width:18px;height:18px"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>MedAdhere — Medical Tracking System</h3>
+            <p>A comprehensive medication adherence tracking platform with patient management, 
+            nurse/doctor assignment, real-time chatbot, and emergency alert systems.</p>
+            <div class="project-tags">
+              <span class="project-tag">Flutter</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">REST API</span>
+              <span class="project-tag">Real-Time</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Blockchain -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-image">
+            <div class="project-image-placeholder">⛓️</div>
+            <div class="project-overlay">
+              <a href="https://github.com/yogeshpd69/Custom-Blockchain" target="_blank" class="project-link" aria-label="GitHub">
+                <i data-lucide="github" style="width:18px;height:18px"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Custom Blockchain</h3>
+            <p>Built a custom blockchain implementation from scratch, demonstrating understanding of 
+            distributed systems, hashing, consensus mechanisms, and peer-to-peer networking.</p>
+            <div class="project-tags">
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">Blockchain</span>
+              <span class="project-tag">Cryptography</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Must Visit Nepal -->
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-image">
+            <div class="project-image-placeholder">🏔️</div>
+            <div class="project-overlay">
+              <a href="https://github.com/yogeshpd69/Must-Visit-Nepal" target="_blank" class="project-link" aria-label="GitHub">
+                <i data-lucide="github" style="width:18px;height:18px"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Must Visit Nepal</h3>
+            <p>A tourism-focused web application showcasing Nepal's beautiful destinations, 
+            culture, and travel information to promote tourism.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphics Project -->
+        <div class="project-card reveal reveal-delay-4">
+          <div class="project-image">
+            <div class="project-image-placeholder">🎨</div>
+            <div class="project-overlay">
+              <a href="https://github.com/yogeshpd69/GraphicsProject" target="_blank" class="project-link" aria-label="GitHub">
+                <i data-lucide="github" style="width:18px;height:18px"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Computer Graphics Project</h3>
+            <p>A computer graphics visualization project implementing rendering algorithms, 
+            transformations, and visual effects using Python.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Graphics</span>
+              <span class="project-tag">OpenGL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- EXPERIENCE / ACTIVITIES SECTION -->
+  <!-- ============================================ -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Activities</span>
+        <h2 class="section-title">Hackathons & Activities</h2>
+        <p class="section-subtitle">Events and activities that shaped my journey as a developer.</p>
+      </div>
+
+      <div class="experience-grid">
+        <!-- Sagarmatha Tech Fest -->
+        <div class="experience-card reveal reveal-delay-1">
+          <div class="exp-icon">🏆</div>
+          <h3>Sagarmatha Tech-Fest Hackathon</h3>
+          <div class="exp-date">36-Hour Hackathon</div>
+          <p>Participated in the intensive 36-hour hackathon at Sagarmatha Engineering College, 
+          collaborating with a team to build a working prototype under tight deadlines. 
+          This experience sharpened my rapid prototyping and teamwork skills.</p>
+        </div>
+
+        <!-- King's College -->
+        <div class="experience-card reveal reveal-delay-2">
+          <div class="exp-icon">💡</div>
+          <h3>King's College Semicolon Hackathon</h3>
+          <div class="exp-date">Competitive Hackathon</div>
+          <p>Competed in the Semicolon Hackathon organized by King's College, 
+          tackling real-world challenges with innovative solutions. 
+          Gained valuable experience in presenting ideas and working under pressure.</p>
+        </div>
+
+        <!-- Open Source -->
+        <div class="experience-card reveal reveal-delay-3">
+          <div class="exp-icon">🌍</div>
+          <h3>Hacktoberfest Contributor</h3>
+          <div class="exp-date">Open Source</div>
+          <p>Active contributor during Hacktoberfest, contributing to open-source DSA repositories 
+          and learning best practices in collaborative software development, 
+          version control, and code review.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================================ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>Get in touch</h3>
+          <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+          Feel free to reach out through any of the channels below.</p>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-method-icon">
+                <i data-lucide="mail" style="width:20px;height:20px;color:var(--accent-3)"></i>
+              </div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:niranjanpd46@gmail.com">niranjanpd46@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">
+                <i data-lucide="phone" style="width:20px;height:20px;color:var(--accent-3)"></i>
+              </div>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+9779865901257">+977-9865901257</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">
+                <i data-lucide="map-pin" style="width:20px;height:20px;color:var(--accent-3)"></i>
+              </div>
+              <div>
+                <span>Location</span>
+                <p>Kirtipur-09, Kathmandu, Nepal</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://github.com/yogeshpd42" target="_blank" rel="noopener" aria-label="GitHub" id="contact-github">
+              <i data-lucide="github" style="width:20px;height:20px"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" id="contact-linkedin">
+              <i data-lucide="linkedin" style="width:20px;height:20px"></i>
+            </a>
+            <a href="mailto:niranjanpd46@gmail.com" aria-label="Email" id="contact-email">
+              <i data-lucide="mail" style="width:20px;height:20px"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal">
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Web3Forms access key — replace with your own from https://web3forms.com -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+            <input type="hidden" name="subject" value="New message from yogeshpandey1.com.np" />
+            <input type="hidden" name="from_name" value="Portfolio Contact Form" />
+            <input type="checkbox" name="botcheck" style="display: none;" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" name="subject_line" placeholder="Project collaboration, Job opportunity..." />
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">
+              <i data-lucide="send" style="width:18px;height:18px"></i>
+              Send Message
+            </button>
+
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-left">
+        <p>&copy; 2026 Yogesh Pandey. Built with <span class="heart">♥</span> in Kathmandu.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#hero">Back to Top</a>
+        <a href="https://github.com/yogeshpd42" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:niranjanpd46@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i data-lucide="chevron-up" style="width:24px;height:24px"></i>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
