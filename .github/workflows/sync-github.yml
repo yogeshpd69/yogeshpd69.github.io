@@ -1,0 +1,63 @@
+name: Sync GitHub Projects
+
+on:
+  schedule:
+    # Check once per day at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check GitHub repositories for updates
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-github.mjs
+
+      - name: Create or update approval Pull Request
+        if: steps.sync.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SYNC_SUMMARY: ${{ steps.sync.outputs.summary }}
+        run: |
+          BRANCH="chore/sync-github-projects"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add data/projects.json
+
+          if git diff --cached --quiet; then
+            echo "No staged changes to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: propose GitHub portfolio project updates"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          BODY=$(printf '## GitHub Portfolio Sync — Approval Required\n\n%s\n\n---\n**How to decide:**\n- **Approve & publish:** Merge this Pull Request.\n- **Skip a suggested repo:** Edit `data/projects.json` on this branch and move its name to `ignoredRepos`, or close this PR.\n' "$SYNC_SUMMARY")
+
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body "$BODY"
+          else
+            gh pr create \
+              --title "Sync GitHub updates for portfolio review" \
+              --body "$BODY" \
+              --head "$BRANCH" \
+              --base main
+          fi

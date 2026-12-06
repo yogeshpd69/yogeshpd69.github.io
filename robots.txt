@@ -1,0 +1,4 @@
+# robots.txt for Yogesh Pandey Portfolio
+User-agent: *
+Allow: /
+Sitemap: https://yogeshpandey1.com.np/sitemap.xml

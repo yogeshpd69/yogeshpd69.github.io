@@ -1,0 +1,70 @@
+{
+  "githubUsername": "yogeshpd69",
+  "lastSynced": "2026-12-06T00:00:00Z",
+  "projects": [
+    {
+      "repo": "loksewa-hub",
+      "title": "Loksewa Hub",
+      "description": "Web platform built around Nepal Public Service Commission (PSC) preparation and study workflows.",
+      "url": "https://github.com/yogeshpd69/loksewa-hub",
+      "liveUrl": "https://loksewa-hub-mauve.vercel.app",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Web App", "PSC"],
+      "stars": 0,
+      "pushedAt": "2026-09-11T19:28:24Z"
+    },
+    {
+      "repo": "md-pdf-converter",
+      "title": "MD & PDF Converter",
+      "description": "A web utility for bidirectional Markdown-to-PDF and PDF-to-Markdown document conversion.",
+      "url": "https://github.com/yogeshpd69/md-pdf-converter",
+      "liveUrl": null,
+      "language": "Python",
+      "tags": ["Python", "Markdown", "PDF"],
+      "stars": 0,
+      "pushedAt": "2026-08-27T03:29:56Z"
+    },
+    {
+      "repo": "file-org-executable",
+      "title": "File Organizer Executable",
+      "description": "Cross-platform desktop executable that automatically organizes local files with per-OS builds.",
+      "url": "https://github.com/yogeshpd69/file-org-executable",
+      "liveUrl": null,
+      "language": "Python",
+      "tags": ["Python", "Desktop", "Automation"],
+      "stars": 0,
+      "pushedAt": "2026-08-24T04:35:00Z"
+    },
+    {
+      "repo": "medadhere",
+      "title": "MedAdhere",
+      "description": "Medication adherence tracking platform supporting patient management, doctor/nurse assignment, real-time chat, and emergency alerts.",
+      "url": "https://github.com/yogeshpd69/medadhere",
+      "liveUrl": null,
+      "language": "Dart",
+      "tags": ["Flutter", "Dart", "Healthcare"],
+      "stars": 0,
+      "pushedAt": "2026-03-28T11:34:29Z"
+    },
+    {
+      "repo": "GraphicsProject",
+      "title": "Computer Graphics Project",
+      "description": "Computer graphics visualization implementing rendering algorithms, geometric transformations, and visual effects in Python.",
+      "url": "https://github.com/yogeshpd69/GraphicsProject",
+      "liveUrl": null,
+      "language": "Python",
+      "tags": ["Python", "Computer Graphics", "OpenGL"],
+      "stars": 0,
+      "pushedAt": "2025-07-14T17:54:14Z"
+    }
+  ],
+  "ignoredRepos": [
+    "Custom-Blockchain",
+    "Must-Visit-Nepal",
+    "yogeshpd69",
+    "HTML-CSS-training",
+    "Project",
+    "Software-Fellowship",
+    "Hacktoberfest2023-DSA"
+  ]
+}
