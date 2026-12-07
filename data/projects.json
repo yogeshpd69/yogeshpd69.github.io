@@ -1,7 +1,20 @@
 {
   "githubUsername": "yogeshpd69",
-  "lastSynced": "2026-12-06T00:00:00Z",
+  "lastSynced": "2026-12-07T18:22:11.488Z",
   "projects": [
+    {
+      "repo": "yogeshpd69.github.io",
+      "title": "Yogeshpd69.Github.Io",
+      "description": "Repository yogeshpd69.github.io on GitHub.",
+      "url": "https://github.com/yogeshpd69/yogeshpd69.github.io",
+      "liveUrl": null,
+      "language": "HTML",
+      "tags": [
+        "HTML"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-12-06T18:07:42Z"
+    },
     {
       "repo": "loksewa-hub",
       "title": "Loksewa Hub",
@@ -9,7 +22,11 @@
       "url": "https://github.com/yogeshpd69/loksewa-hub",
       "liveUrl": "https://loksewa-hub-mauve.vercel.app",
       "language": "TypeScript",
-      "tags": ["TypeScript", "Web App", "PSC"],
+      "tags": [
+        "TypeScript",
+        "Web App",
+        "PSC"
+      ],
       "stars": 0,
       "pushedAt": "2026-09-11T19:28:24Z"
     },
@@ -20,7 +37,11 @@
       "url": "https://github.com/yogeshpd69/md-pdf-converter",
       "liveUrl": null,
       "language": "Python",
-      "tags": ["Python", "Markdown", "PDF"],
+      "tags": [
+        "Python",
+        "Markdown",
+        "PDF"
+      ],
       "stars": 0,
       "pushedAt": "2026-08-27T03:29:56Z"
     },
@@ -31,7 +52,11 @@
       "url": "https://github.com/yogeshpd69/file-org-executable",
       "liveUrl": null,
       "language": "Python",
-      "tags": ["Python", "Desktop", "Automation"],
+      "tags": [
+        "Python",
+        "Desktop",
+        "Automation"
+      ],
       "stars": 0,
       "pushedAt": "2026-08-24T04:35:00Z"
     },
@@ -42,7 +67,11 @@
       "url": "https://github.com/yogeshpd69/medadhere",
       "liveUrl": null,
       "language": "Dart",
-      "tags": ["Flutter", "Dart", "Healthcare"],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Healthcare"
+      ],
       "stars": 0,
       "pushedAt": "2026-03-28T11:34:29Z"
     },
@@ -53,7 +82,11 @@
       "url": "https://github.com/yogeshpd69/GraphicsProject",
       "liveUrl": null,
       "language": "Python",
-      "tags": ["Python", "Computer Graphics", "OpenGL"],
+      "tags": [
+        "Python",
+        "Computer Graphics",
+        "OpenGL"
+      ],
       "stars": 0,
       "pushedAt": "2025-07-14T17:54:14Z"
     }
